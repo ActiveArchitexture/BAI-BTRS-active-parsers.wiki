@@ -1,6 +1,6 @@
 https://github.com/harc/ohm
 
-https://nextjournal.com/dubroy/ohm-parsing-made-easy
+[Ohm: Parsing Made Easy](https://nextjournal.com/dubroy/ohm-parsing-made-easy)
 
 https://ohmlang.github.io/editor/
 
